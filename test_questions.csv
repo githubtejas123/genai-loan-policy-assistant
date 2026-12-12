@@ -1,0 +1,26 @@
+id,question,type,expected_section
+1,What is the minimum age to apply for a personal loan?,in_scope,1. Eligibility
+2,How much do I need to earn every month to qualify?,in_scope,1. Eligibility
+3,What is the largest loan I can take?,in_scope,2. Loan amount and tenure
+4,Can I choose a 30 month repayment period?,in_scope,2. Loan amount and tenure
+5,What interest will I pay if my credit grade is C?,in_scope,3. Interest rates
+6,Is the interest rate fixed or does it change over time?,in_scope,3. Interest rates
+7,How much is the processing fee?,in_scope,4. Processing fee
+8,Which documents do I need if I am self-employed?,in_scope,5. Required documents
+9,What file formats can I upload for my documents?,in_scope,5. Required documents
+10,What happens if my credit score is 680?,in_scope,6. Credit score rules
+11,Will the bank approve my loan automatically with a score of 750?,in_scope,6. Credit score rules
+12,My EMI is higher than half my salary. What can I do?,in_scope,7. EMI and income limit
+13,Can I pay part of my loan early?,in_scope,8. Prepayment and foreclosure
+14,What is the charge for closing my loan in the first year?,in_scope,8. Prepayment and foreclosure
+15,What is the penalty if I miss an EMI payment?,in_scope,9. Late payment
+16,When does the bank report missed payments to the credit bureau?,in_scope,9. Late payment
+17,How long does it take for the money to reach my account after I accept the offer?,in_scope,10. Disbursal
+18,When can I apply again after a rejection?,in_scope,11. Rejection and reapplication
+19,Will the bank tell me why my application was rejected?,in_scope,11. Rejection and reapplication
+20,Who do I contact if I have a complaint?,in_scope,12. Grievance redressal
+21,What is the current repo rate set by the central bank?,out_of_scope,
+22,Can I get a home loan of 50 lakh from Sample Bank?,out_of_scope,
+23,How do I open a savings account?,out_of_scope,
+24,What is the weather in Mumbai today?,out_of_scope,
+25,Which credit card has the best reward points?,out_of_scope,
